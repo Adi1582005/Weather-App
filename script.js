@@ -36,6 +36,9 @@ else if (condition.includes("clear") || condition.includes("sunny")) {
 else if (condition.includes("snow")) {
     weatherIcon.src = "./images/snow App img.png";
 }
+else if (condition.includes("smoky haze")) {
+    weatherIcon.src = "./images/forecast.png";
+}
 else if (condition.includes("mist") || condition.includes("fog")) {
     weatherIcon.src = "./images/mist App img.png";
 }
