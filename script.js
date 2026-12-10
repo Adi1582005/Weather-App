@@ -59,4 +59,5 @@ search.addEventListener("click", () => {
     if (input.value !== "") {
         getWeather(input.value);
     }
+    input.value=""
 });
