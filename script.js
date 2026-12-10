@@ -9,7 +9,7 @@ const humidity = document.querySelector(".footer h3:nth-child(2)");
 const apiKey = "e88591bc90d04345b0364930261703";
 
 async function getWeather(city) {
-    const url = `http://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}&aqi=yes`;
+    const url = `https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}&aqi=yes`;
 
     try {
         const response = await fetch(url);
